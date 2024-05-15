@@ -16,7 +16,7 @@ example terraform-provider-ibm_1.64.0_darwin_amd64.zip
 Upload all the binary to the above link.
 
 6. 
-Inform the same in the #channel 
+Inform the same in the #csi-platform-plugins-terraform-dev 
 
 
 
