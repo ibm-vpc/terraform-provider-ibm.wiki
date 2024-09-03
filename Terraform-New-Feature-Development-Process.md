@@ -1,9 +1,9 @@
-API SPEC:
+API Spec:
 - clone https://github.ibm.com/riaas/api-spec and move your feature below maturity ga block,
 - run command `./build/node_modules/.bin/build-vpc-spec -x public ./spec "" --feature <YOUR FEATURE NAME>  -o openapi.yaml`
 - now the spec is ready
 
-GENERATING SDK:
+Generating SDK:
 - Get the https://github.ibm.com/CloudEngineering/openapi-sdkgen appropriate version of the release.
 - https://github.ibm.com/Bluemix/genesis-ui/blob/master/scripts/sdk/sdk-generator/generate.sh locate the sdk generator here SDKGEN=./openapi-sdkgen and locate your above spec here APIDOCS=scoped/openapi.yaml
 - run sh generate.sh
