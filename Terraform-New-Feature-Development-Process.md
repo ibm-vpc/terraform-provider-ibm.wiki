@@ -20,6 +20,7 @@ Terraform Development:
 - Create the appropriate files(datasource, resource, acceptancetest, docs) and resolve the errors.
 - Test the above files with your terraform configuration and attach the results.
 - Create PR in ibm-vpc repo and Assign for review.
+- Verify doc in tool `https://registry.terraform.io/tools/doc-preview`
 
 Release feature:
 - Once the feature is available in https://github.com/IBM/vpc-go-sdk, remove common SDK and modify the go.mod with the appropriate version.
