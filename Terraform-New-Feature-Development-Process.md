@@ -21,6 +21,7 @@ Terraform Development:
 - Test the above files with your terraform configuration and attach the results.
 - Create PR in ibm-vpc repo and Assign for review.
 - Verify doc in tool https://registry.terraform.io/tools/doc-preview
+- Upload the binary to artifactory - https://github.com/ibm-vpc/terraform-provider-ibm/wiki/Upload-Binary-to-Artifactory
 
 Release feature:
 - Once the feature is available in https://github.com/IBM/vpc-go-sdk, remove common SDK and modify the go.mod with the appropriate version.
